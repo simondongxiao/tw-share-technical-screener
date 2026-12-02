@@ -2,8 +2,8 @@
 
 Published entry: https://simondongxiao.github.io/tw-share-technical-screener/
 
-Generated at: 2026-11-30 21:41:14 +0800
+Generated at: 2026-12-02 20:22:31 +0800
 
-Base trading date: 2026-11-30
+Base trading date: 2026-12-02
 
 Data sources: TWSE/TPEx ordinary-share universe; base-date close × issued ordinary shares for market cap; Yahoo Finance chart API for price/K-line. Main business/sub-sector labels combine official industry codes with conservative company-level refinements; unresolved cases are explicitly marked pending verification.
